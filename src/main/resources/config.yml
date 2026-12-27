@@ -1,0 +1,30 @@
+prefix: '&8[&6AdminProtect&8]&r'
+
+admins:
+  - name: Admin
+    password: '1234'
+  - name: Moderator
+    password: 'qwerty'
+  - name: Owner
+    password: 'superpass'
+
+messages:
+  auth_request: '{prefix} Уважаемый, вы помечены с админ правами, введите свой админ пинкод через /pas'
+  wrong_pin: '{prefix} Уважаемый {player}, вы ввели админ пароль не верно, повторите попытку!'
+  ban_reason: '{prefix} Уважаемый, вы ввели не верно админ пинкод, ваша учетная запись заморожена на 5 минут! By Coins ЗАЩИТА'
+  success_broadcast: '{prefix} Уважаемый администратор {player} ввел свой пароль верно! Ip address: {ip}'
+  blocked_command: '{prefix} Вы должны сначала ввести пин-код. Используйте /pas <пин>'
+  blocked_chat: '{prefix} Пожалуйста, введите пин-код цифрами в чат или используйте /pas <пин>'
+  admin_online_header: '{prefix} Онлайн администраторы:'
+  admin_online_entry: '{prefix}  - {player}'
+  no_admins_online: '{prefix} Нет администраторов в сети.'
+  logs_header: '{prefix} История входов администраторов:'
+  logs_entry: '{prefix} {player} - {time} - {ip}'
+  no_logs: '{prefix} История пуста.'
+
+max_attempts: 3
+ban_duration_minutes: 5
+
+effects:
+  blindness: true
+  invisibility: true

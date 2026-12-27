@@ -1,0 +1,30 @@
+name: xProtect
+version: 1.2.0
+main: ru.xProtect.xxx.AdminProtect
+api-version: 1.16
+author: InkVortexOff
+
+commands:
+  pas:
+    description: Ввод админского пин-кода
+    permission: adminprotect.pas
+    permission-message: '{prefix} У вас нет прав для использования этой команды.'
+  admins-online:
+    description: Список администраторов онлайн
+    permission: adminprotect.adminsonline
+    permission-message: '{prefix} У вас нет прав.'
+  admins-logs:
+    description: История успешных входов админов
+    permission: adminprotect.adminslogs
+    permission-message: '{prefix} У вас нет прав.'
+
+permissions:
+  adminprotect.pas:
+    description: Разрешает использовать /pas (ввод пин-кода)
+    default: true
+  adminprotect.adminsonline:
+    description: Разрешает использовать /admins-online
+    default: op
+  adminprotect.adminslogs:
+    description: Разрешает использовать /admins-logs
+    default: op
